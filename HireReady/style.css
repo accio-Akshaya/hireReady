@@ -1,0 +1,323 @@
+/* ================= BASE STYLES ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #2563eb;
+  --dark: #0f172a;
+  --gray: #64748b;
+  --light: #f8fafc;
+  --text: #1e293b;
+  --bg: #ffffff;
+  --muted: #6b7280;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  background: var(--light);
+  color: var(--text);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.8;
+}
+
+.btn-outline {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: white;
+  padding: 18px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Small screen navbar */
+@media (max-width: 768px) {
+  .nav-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: white;
+  padding: 80px 0;
+}
+
+.hero-flex {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  color: var(--gray);
+  margin-bottom: 18px;
+}
+
+/* Hero mini cards */
+.hero-illustration {
+  position: relative;
+  width: 300px;
+}
+
+.card-mini {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  margin: 10px 0;
+}
+
+/* ================= SECTIONS ================= */
+section {
+  margin-top: 60px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: var(--dark);
+}
+
+/* Grid helpers */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ================= FEATURED COMPANIES ================= */
+.company-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.logo-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ================= CATEGORIES ================= */
+.category-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* ================= HOW IT WORKS ================= */
+.step-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.step-badge {
+  background: var(--primary);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 55%;
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  font-size: 16px;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testimonial-card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  font-style: italic;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* ================= AUTH SECTION ================= */
+.auth-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.auth-card {
+  max-width: 420px;
+  width: 100%;
+  padding: 32px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Auth form elements */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--gray);
+  border-radius: 6px;
+}
+
+/* ================= JOB CARD STYLES ================= */
+.job-card {
+  padding: 24px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.job-card .company-name,
+.job-card .salary {
+  color: var(--gray);
+  margin: 10px 0;
+}
+
+.tags {
+  margin-bottom: 10px;
+}
+
+.tags .badge {
+  margin-right: 6px;
+}
+
+/* ================= JOB DETAIL ================= */
+.job-header {
+  text-align: center;
+}
+
+.job-header .tags {
+  justify-content: center;
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.job-section ul {
+  margin-left: 20px;
+  list-style: disc;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  margin-top: 60px;
+  background: var(--dark);
+  color: white;
+  padding: 20px 0;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
